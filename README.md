@@ -31,3 +31,8 @@ This approach comes from [Hyperbelt](https://github.com/josh-tf/hyperbelt) by Jo
 - Dismantling a belt may give back its cost at the current slider setting, not at the one you built it with.
 - Without the mod, belts go back to their normal speed and cost.
 - Tested in single player, with 500 of 500 items arriving through splitters, mergers and lifts at the highest speed, also at 30 fps. Also tested in multiplayer on a Windows dedicated server.
+
+## Changelog
+
+- **1.0.1:** Builds for Windows dedicated servers. Tested in multiplayer.
+- **1.0.0:** First release.
