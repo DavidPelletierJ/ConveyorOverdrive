@@ -49,7 +49,7 @@ In a test factory with about 3,700 fast belt lines, all at maximum speed, the mo
 
 ## Multiplayer and servers
 
-Multiplayer and dedicated servers haven't been tested yet.
+Works in multiplayer and on **Windows dedicated servers**. Linux servers aren't supported yet.
 
 ## Credits
 
@@ -59,6 +59,7 @@ Source code: [GitHub](https://github.com/DavidPelletierJ/ConveyorOverdrive)
 
 ## Changelog
 
+- **1.0.1:** Builds for Windows dedicated servers. Tested in multiplayer.
 - **1.0.0:** First release.
 
 Found a bug or have an idea? Leave a comment on this page.

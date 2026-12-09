@@ -30,4 +30,4 @@ This approach comes from [Hyperbelt](https://github.com/josh-tf/hyperbelt) by Jo
 - Modded buildings that take items from belts in their own way may only take one item per frame.
 - Dismantling a belt may give back its cost at the current slider setting, not at the one you built it with.
 - Without the mod, belts go back to their normal speed and cost.
-- Tested in single player, with 500 of 500 items arriving through splitters, mergers and lifts at the highest speed, also at 30 fps. Multiplayer and dedicated servers have not been tested.
+- Tested in single player, with 500 of 500 items arriving through splitters, mergers and lifts at the highest speed, also at 30 fps. Also tested in multiplayer on a Windows dedicated server.

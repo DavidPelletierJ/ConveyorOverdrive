@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
-	"SemVersion": "1.0.0",
+	"VersionName": "1.0.1",
+	"SemVersion": "1.0.1",
 	"GameVersion": ">=520140",
 	"FriendlyName": "Conveyor Overdrive",
 	"Description": "Sliders for the speed and build cost of the Mk.1 to Mk.6 conveyor belts and lifts, up to 10,000 items per minute.",
